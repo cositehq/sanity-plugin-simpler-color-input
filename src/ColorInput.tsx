@@ -12,7 +12,7 @@ import {
   Text,
   TextInput,
 } from '@sanity/ui'
-import {type ColorResult, type HsvaColor} from '@uiw/react-color'
+import type {ColorResult, HsvaColor} from '@uiw/react-color'
 import {useCallback, useEffect, useRef, useState} from 'react'
 import {type ObjectInputProps, type ObjectOptions, type ObjectSchemaType, set, unset} from 'sanity'
 

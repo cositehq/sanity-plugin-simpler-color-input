@@ -1,5 +1,5 @@
 import {type BlockAnnotationProps} from 'sanity'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 const ColorSpan = styled.span<{color: string}>`
   & > span {
