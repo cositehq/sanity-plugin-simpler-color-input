@@ -1,17 +1,8 @@
-import {ChevronDownIcon, SearchIcon} from '@sanity/icons'
-import {CloseIcon} from '@sanity/icons'
-import {
-  Box,
-  Button,
-  Card,
-  Container,
-  Flex,
-  Inline,
-  Popover,
-  Stack,
-  Text,
-  TextInput,
-} from '@sanity/ui'
+import {ChevronDownIcon} from '@sanity/icons/ChevronDown'
+import {CloseIcon} from '@sanity/icons/Close'
+import {SearchIcon} from '@sanity/icons/Search'
+import {Box, Button, Card, Container, Flex, Inline, Stack, Text, TextInput} from '@sanity/ui'
+import {Popover} from '@sanity/ui/popover'
 import type {ColorResult, HsvaColor} from '@uiw/react-color'
 import {useCallback, useEffect, useRef, useState} from 'react'
 import {type ObjectInputProps, type ObjectOptions, type ObjectSchemaType, set, unset} from 'sanity'
@@ -211,7 +202,7 @@ export const SimplerColorInput = (props: ObjectInputProps) => {
                   }}
                   style={{borderTopLeftRadius: '0', borderBottomLeftRadius: '0'}}
                 >
-                  <Inline space={1}>
+                  <Inline gap={1}>
                     <CloseIcon width={24} height={24} />
                     <Text weight="semibold">Clear</Text>
                   </Inline>
@@ -261,7 +252,7 @@ export const SimplerColorInput = (props: ObjectInputProps) => {
                       onClick={() => handleChange(color)}
                     >
                       <Box>
-                        <Inline space={3}>
+                        <Inline gap={3}>
                           <Card
                             style={{backgroundColor: color.value, width: '16px', height: '16px'}}
                             radius={2}
