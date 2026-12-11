@@ -18,17 +18,14 @@
   "license": "MIT",
   "author": "Alyssa Melendez <alyssa@cositehq.com>",
   "sideEffects": false,
+  "type": "module",
   "exports": {
     ".": {
       "source": "./src/index.ts",
-      "import": "./lib/index.mjs",
-      "require": "./lib/index.js",
       "default": "./lib/index.js"
     },
     "./package.json": "./package.json"
   },
-  "main": "./lib/index.js",
-  "module": "./lib/index.esm.js",
   "types": "./lib/index.d.ts",
   "files": [
     "lib",
@@ -52,19 +49,20 @@
     "conventional-changelog-conventionalcommits": ">= 8.0.0"
   },
   "dependencies": {
-    "@sanity/icons": "^3.7.4",
+    "@sanity/icons": "^5.4.0",
     "@sanity/incompatible-plugin": "^1.0.5",
-    "@sanity/ui": "^3.1.11",
+    "@sanity/ui": "^4.4.14",
     "@uiw/react-color": "^2.3.0",
     "react-icons": "^5.3.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.5.0",
     "@commitlint/config-conventional": "^19.5.0",
-    "@sanity/pkg-utils": "^6.11.8",
-    "@sanity/plugin-kit": "^4.0.18",
+    "@sanity/pkg-utils": "^14.3.5",
+    "@sanity/plugin-kit": "^12.0.0",
     "@sanity/prettier-config": "1.0.3",
     "@sanity/semantic-release-preset": "^5.0.0",
+    "@sanity/tsconfig": "^2.2.1",
     "@types/react": "^19.0.0",
     "@types/react-color": "^2.17.11",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
@@ -79,30 +77,37 @@
     "lint-staged": "^13.0.3",
     "npm-run-all2": "^5.0.2",
     "prettier": "^3.3.3",
-    "react": "^19.2.2",
-    "react-dom": "^19.2.2",
-    "sanity": "^6.18.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.0.0",
     "semantic-release": "^24.2.0",
-    "styled-components": "^6.2.0",
-    "typescript": "^5.6.3"
+    "styled-components": "^6.7.0",
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
     "react": "^19.2.2",
     "react-dom": "^19.2.2",
-    "sanity": "^5.0.0 || ^6.0.0",
+    "sanity": "^6.27.0 || ^7.0.0",
     "styled-components": "^6.1.15"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12"
   },
   "sanityPlugin": {
     "verifyPackage": {
       "sanityV2Json": false,
-      "v2PluginMigrated": false
+      "v2PluginMigrated": false,
+      "bannedFiles": false,
+      "oxfmt": false,
+      "oxlint": false
     }
   },
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "exports": {
+      ".": "./lib/index.js",
+      "./package.json": "./package.json"
+    }
   },
   "sanityExchangeUrl": "https://www.sanity.io/plugins/sanity-plugin-simpler-color-input"
 }
